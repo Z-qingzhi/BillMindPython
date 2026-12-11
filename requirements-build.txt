@@ -1,0 +1,4 @@
+-r requirements.txt
+PyInstaller==6.22.3
+Pillow==13.0.0
+rapidocr-onnxruntime==1.2.3
